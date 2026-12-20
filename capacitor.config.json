@@ -1,0 +1,16 @@
+{
+  "appId": "com.faizhesaplama.app",
+  "appName": "Faiz",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0f6e56"
+  },
+  "ios": {
+    "backgroundColor": "#0f6e56",
+    "contentInset": "automatic"
+  },
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "capacitor"
+  }
+}
